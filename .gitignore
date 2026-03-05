@@ -1,0 +1,32 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.env
+*.log
+assignment_guidelines.txt
+# ETL outputs (regenerated on run)
+data/processed/
+
+# Trace logs (regenerated on run)
+traces/
+
+# PDF source (too large for git; document in README)
+*.pdf
+
+# Duplicate / temp
+explanation copy/
+explanation/
+tmp_*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Agent
+.gemini/
+.agents/
+.agent/
